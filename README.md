@@ -1,11 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="Double Commander 2026 logo" width="96"></p>
 <h1 align="center">Double Commander 2026</h1>
 <p align="center">Free two-panel file manager for Windows with tabs, archive plugins, FTP and built-in rename and folder synchronisation tools</p>
+<p align="center"><b>Double Commander 2026 1.2.13 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-1.2.13-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="https://software-expert.cc/download_double-commander-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -19,37 +22,36 @@ This page covers the Windows edition: what changed in 1.2.13, the main window an
 
 ## Screenshots
 
-![Double Commander 2026 main window with two file panels, tab bar, drive bar and folder list](screenshots/double_commander_2026_main_window.png)
+![Double Commander 2026 main window with two file panels, tab bar, drive bar and folder list](screenshots/double-commander-2026-1.png)
 
-![Double Commander 2026 Synchronize directories dialog with the compare options and file list](screenshots/double_commander_2026_sync_directories.png)
+![Double Commander 2026 Synchronize directories dialog with the compare options and file list](screenshots/double-commander-2026-2.png)
 
 <p align="center">
   <a href="https://software-expert.cc/download_double-commander-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Two panels with tab bars:** Each panel keeps its own folder, tab bar and sort order, and a single click on a tab or the drive bar switches location without opening new windows.
-
 - **Keyboard-driven workflow:** Function keys, Alt shortcuts, a directory hotlist and a command line field at the bottom cover the whole workflow, so a file operation never needs the mouse.
-
 - **Archive handling through plugins:** ZIP, 7-Zip, RAR, TAR, gzip, bzip2 and xz archives open in a panel like folders, with extraction, packing and browsing inside the archive.
-
 - **FTP and SFTP panels:** Panel connections to FTP and SFTP servers work like local folders, with copy, delete, rename and preview applied straight to the remote side.
-
 - **Multi-rename tool:** Rename a whole selection from a template with counters, date and time placeholders and search-and-replace; version 1.2 also replaces inside file extensions.
-
 - **Synchronise directories:** The synchronise dialog compares two trees by date, size and content, shows the direction of each change and applies the filtered set in one pass.
-
 - **Find files and compare by content:** Search by name, mask, text, size and date, including inside subfolders and archives, then compare two files side by side with highlighted differences.
-
 - **Checksum dialog:** Compute or verify XXH128, BLAKE3, SHA256, SHA3 and SHA512 hashes for selected files, and write a separate checksum file per directory.
-
 - **Internal viewer, editor and image preview:** Quick view shows text, hex, images and the new GIF engine in a panel, with the built-in editor available for small edits on the spot.
-
 - **Portable and multi-platform:** Windows builds come as installers, MSI packages or a portable ZIP, and the same codebase ships for Linux and macOS.
 
-## How it works
+## What's new in 1.2.13
+
+- **Two panels with tab bars**
+- **Keyboard-driven workflow**
+- **Archive handling through plugins**
+- **FTP and SFTP panels**
+
+## How to install
 
 1. Press the download button on this page and save the Double Commander 1.2.13 package for your Windows edition (32-bit or 64-bit, installer, MSI or portable ZIP) from the landing page.
 2. Run the installer or unpack the ZIP and start doublecmd.exe. First launch opens a two-panel window with the drives in the drive bar.
@@ -127,6 +129,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_double-commander-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: double commander 2026 · double commander 2026 free download · double commander 2026 full version · double commander 2026 offline installer · double commander 2026 windows 11 · double commander 2026 windows 10 · double commander 2026 setup · double commander 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 

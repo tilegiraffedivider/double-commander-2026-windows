@@ -1,5 +1,5 @@
-Changes in this build
+== 1.2.13 (2026-12-11) ==
 
-- sync with upstream
-- build fixes for Windows 11 24H2
-- minor cleanups
+- fixed crash on window resize
+- refreshed installer manifest
+- improved playlist parsing
