@@ -32,7 +32,6 @@ This page covers the Windows edition: what changed in 1.2.13, the main window an
 
 ## Features
 
-
 - **Two panels with tab bars:** Each panel keeps its own folder, tab bar and sort order, and a single click on a tab or the drive bar switches location without opening new windows.
 - **Keyboard-driven workflow:** Function keys, Alt shortcuts, a directory hotlist and a command line field at the bottom cover the whole workflow, so a file operation never needs the mouse.
 - **Archive handling through plugins:** ZIP, 7-Zip, RAR, TAR, gzip, bzip2 and xz archives open in a panel like folders, with extraction, packing and browsing inside the archive.
@@ -129,9 +128,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_double-commander-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: double commander 2026 · double commander 2026 free download · double commander 2026 full version · double commander 2026 offline installer · double commander 2026 windows 11 · double commander 2026 windows 10 · double commander 2026 setup · double commander 2026 x64*
 
 ## Credits
 
