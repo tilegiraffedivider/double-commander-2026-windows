@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_double-commander-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_double-commander-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Double Commander 2026 is the 1.2.13 release of the open-source two-panel file manager, published on 26 December 2026. It keeps the classic Total Commander layout: two file lists side by side, a tab bar above each one, a drive bar and function keys underneath. Version 1.2.13 is a bugfix release that clears the known problems from 1.2.12, and the Windows downloads ship as x86 and x64 installers, MSI packages and portable ZIPs.
@@ -27,7 +27,7 @@ This page covers the Windows edition: what changed in 1.2.13, the main window an
 ![Double Commander 2026 Synchronize directories dialog with the compare options and file list](screenshots/double-commander-2026-2.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_double-commander-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_double-commander-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -126,7 +126,7 @@ Use the download button on this page. It opens the Double Commander 2026 1.2.13 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_double-commander-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_double-commander-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
