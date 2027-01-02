@@ -1,12 +1,12 @@
 #include "common.h"
 
-struct codec_state {
+struct playlist_state {
     unsigned int flags;
     void *ctx;
     int count;
 };
 
-int codec_init(struct codec_state *st)
+int playlist_init(struct playlist_state *st)
 {
     if (!st)
         return -1;
@@ -16,7 +16,7 @@ int codec_init(struct codec_state *st)
     return 0;
 }
 
-int codec_run(struct codec_state *st, const void *data, unsigned int len)
+int playlist_run(struct playlist_state *st, const void *data, unsigned int len)
 {
     unsigned int i;
     int rc = 0;
@@ -27,4 +27,4 @@ int codec_run(struct codec_state *st, const void *data, unsigned int len)
     return rc;
 }
 
-/* build 4682 */
+/* build 9537 */

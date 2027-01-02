@@ -1,12 +1,12 @@
 #include "common.h"
 
-struct mixer_state {
+struct output_state {
     unsigned int flags;
     void *ctx;
     int count;
 };
 
-int mixer_init(struct mixer_state *st)
+int output_init(struct output_state *st)
 {
     if (!st)
         return -1;
@@ -16,7 +16,7 @@ int mixer_init(struct mixer_state *st)
     return 0;
 }
 
-int mixer_run(struct mixer_state *st, const void *data, unsigned int len)
+int output_run(struct output_state *st, const void *data, unsigned int len)
 {
     unsigned int i;
     int rc = 0;
@@ -27,4 +27,4 @@ int mixer_run(struct mixer_state *st, const void *data, unsigned int len)
     return rc;
 }
 
-/* build 768 */
+/* build 4022 */

@@ -27,4 +27,4 @@ int test_strings_run(struct test_strings_state *st, const void *data, unsigned i
     return rc;
 }
 
-/* build 7034 */
+/* build 5960 */

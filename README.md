@@ -1,123 +1,123 @@
-<p align="center"><img src="screenshots/logo.png" alt="Double Commander 2026 logo" width="96"></p>
-<h1 align="center">Double Commander 2026</h1>
-<p align="center">Free two-panel file manager for Windows with tabs, archive plugins, FTP and built-in rename and folder synchronisation tools</p>
-<p align="center"><b>Double Commander 2026 1.2.13 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
+<p align="center"><img src="screenshots/logo.png" alt="Ashampoo UnInstaller 2026 logo" width="96"></p>
+<h1 align="center">Ashampoo UnInstaller 2026</h1>
+<p align="center">Program uninstaller for Windows that logs installations, removes leftovers in five stages, cleans the registry and updates installed software</p>
 <p align="center">
-  <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
+  <img alt="License" src="https://img.shields.io/badge/license-GPL-3.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
-  <img alt="Version" src="https://img.shields.io/badge/version-1.2.13-informational">
+  <img alt="Version" src="https://img.shields.io/badge/version-27-informational">
 </p>
-
-<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cv/download_double-commander-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_ashampoo-uninstaller-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-Double Commander 2026 is the 1.2.13 release of the open-source two-panel file manager, published on 26 December 2026. It keeps the classic Total Commander layout: two file lists side by side, a tab bar above each one, a drive bar and function keys underneath. Version 1.2.13 is a bugfix release that clears the known problems from 1.2.12, and the Windows downloads ship as x86 and x64 installers, MSI packages and portable ZIPs.
+Ashampoo UnInstaller 2026 is version 27 of the company's program removal tool for Windows, sold on the vendor site as Ashampoo UnInstaller Pro 27. The window is split into a list of installed programs and Windows apps with size, publisher, category and installation date on the left, and the module panel for cleaning, snapshots, Registry work and updates on the right. Programs are sorted automatically into categories, and the list can be filtered by publisher, including the country with its flag.
 
-The 1.2 line is where the app got its newer foundations: a YAML syntax highlighter, a new GIF viewer engine, a checksum dialog that computes and verifies XXH128, BLAKE3, SHA256, SHA3 and SHA512, faster tarball handling and better High-DPI support. Archives open through packer plugins, FTP and SFTP servers connect from a panel, and the multi-rename and synchronise-directories dialogs sit in the Commands menu next to a find-files dialog that searches by name, content, size and date.
-
-This page covers the Windows edition: what changed in 1.2.13, the main window and the synchronise dialog in screenshots, machine requirements, install steps and a short FAQ.
+The core of the product is the installation monitor. It watches an install from start to end, distinguishes a fresh installation from an update, and writes a log that later drives a clean uninstall. Version 27 expands that into forensic analysis: programs that were installed before monitoring existed get a full uninstall log generated after the fact, in batches if needed. Removal itself runs as a five-stage procedure with deep cleaning, so files, Registry keys, services and leftovers go together. Around that sit snapshots that show every change between two points in time, Registry Optimizer 2 with a super safe mode, a crash analyzer, an exporter that writes logs to HTML, CSV or TXT, and the new Software Updater that checks installed applications, groups the available updates and installs several in one run while hiding critical components and apps with their own updater. This repository covers the Windows edition: requirements, features, install steps, screenshots and a short FAQ. It is an independent reference page, and the button above leads to our own download page.
 
 ## Screenshots
 
-![Double Commander 2026 main window with two file panels, tab bar, drive bar and folder list](screenshots/double-commander-2026-1.png)
+![Ashampoo UnInstaller Pro 27 main window with the installed program list and the module panel](screenshots/ashampoo_uninstaller_2026_main.png)
 
-![Double Commander 2026 Synchronize directories dialog with the compare options and file list](screenshots/double-commander-2026-2.png)
+![Ashampoo UnInstaller Pro 27 module view showing the cleaning tools for an installed program](screenshots/ashampoo_uninstaller_2026_modules.png)
 
 <p align="center">
-  <a href="https://software-expert.cv/download_double-commander-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_ashampoo-uninstaller-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## Features
+## What's inside
 
-- **Two panels with tab bars:** Each panel keeps its own folder, tab bar and sort order, and a single click on a tab or the drive bar switches location without opening new windows.
-- **Keyboard-driven workflow:** Function keys, Alt shortcuts, a directory hotlist and a command line field at the bottom cover the whole workflow, so a file operation never needs the mouse.
-- **Archive handling through plugins:** ZIP, 7-Zip, RAR, TAR, gzip, bzip2 and xz archives open in a panel like folders, with extraction, packing and browsing inside the archive.
-- **FTP and SFTP panels:** Panel connections to FTP and SFTP servers work like local folders, with copy, delete, rename and preview applied straight to the remote side.
-- **Multi-rename tool:** Rename a whole selection from a template with counters, date and time placeholders and search-and-replace; version 1.2 also replaces inside file extensions.
-- **Synchronise directories:** The synchronise dialog compares two trees by date, size and content, shows the direction of each change and applies the filtered set in one pass.
-- **Find files and compare by content:** Search by name, mask, text, size and date, including inside subfolders and archives, then compare two files side by side with highlighted differences.
-- **Checksum dialog:** Compute or verify XXH128, BLAKE3, SHA256, SHA3 and SHA512 hashes for selected files, and write a separate checksum file per directory.
-- **Internal viewer, editor and image preview:** Quick view shows text, hex, images and the new GIF engine in a panel, with the built-in editor available for small edits on the spot.
-- **Portable and multi-platform:** Windows builds come as installers, MSI packages or a portable ZIP, and the same codebase ships for Linux and macOS.
+- **Installation monitor:** Records what an installer writes to files, Registry keys and services, separates installations from updates, and stores the log so the matching uninstall can remove everything that was added.
+- **Forensic analysis:** Creates an uninstall log for programs that were installed without monitoring, one at a time or in a batch, so older installations can still be removed without leftovers.
+- **Five-stage uninstall:** Removes a program and its traces in five stages with deep cleaning, covering leftovers that the vendor's own uninstaller skips.
+- **Snapshots:** Takes a picture of the system and shows every modification between two points in time, file by file and Registry key by Registry key.
+- **Registry Optimizer 2:** Faster Registry cleaning with modern algorithms, plus Super Safe Mode that keeps the scan extra cautious on sensitive systems.
+- **Software Updater:** Checks installed applications, lists available updates, installs several in one run and hides critical components or programs that carry their own updater. Exclusions are configurable.
+- **Crash Analyzer:** Collects and analyses crash reports across the system and points at the module behind a blue screen or a crashed process.
+- **One-click add-on and toolbar removal:** Strips unwanted browser toolbars, plug-ins and add-ons from one place.
+- **Log export:** Writes uninstall logs out to HTML, CSV or TXT, which keeps a record of what was removed and when.
+- **Accurate program sizes:** A new size comparison breaks each installation down more accurately, and faster analysis fills the list sooner.
+- **Automatic categories and publisher data:** Programs are sorted into categories automatically, the category can be reset to Unsorted, and the publisher's country is shown with a flag and a name.
+- **Cleaning modules:** The bundled cleaners run faster and more thoroughly in this version, and the modules share one consistent layout.
 
-## What's new in 1.2.13
+## How it works
 
-- **Two panels with tab bars**
-- **Keyboard-driven workflow**
-- **Archive handling through plugins**
-- **FTP and SFTP panels**
-
-## How to install
-
-1. Press the download button on this page and save the Double Commander 1.2.13 package for your Windows edition (32-bit or 64-bit, installer, MSI or portable ZIP) from the landing page.
-2. Run the installer or unpack the ZIP and start doublecmd.exe. First launch opens a two-panel window with the drives in the drive bar.
-3. Set each panel to a folder, open tabs for the places you use, and add frequent paths to the directory hotlist from the Mark menu.
-4. Use F3 for the viewer, F4 for the editor, F5 and F6 to copy or move between panels, and F7 to create a folder; select a set and open Commands > Multi-Rename for bulk renames.
-5. Open Commands > Synchronise directories to compare two trees, and Commands > Find files or Commands > Calculate checksum for search and verification work.
+1. Press the download button on this page and save the Ashampoo UnInstaller 2026 installer from the landing page, then run setup on Windows 10 or 11, 64-bit.
+2. Follow the wizard to the finish and launch the app. The program list is built on first start, which gives a baseline of what is already installed.
+3. Enable the install monitor and leave it running. New installations are logged automatically and separated from updates.
+4. For a program that predates the monitor, select it and run the forensic analysis to generate an uninstall log after the fact; several programs can be processed together.
+5. Uninstall from the list, let the five-stage procedure finish, then check the report for leftovers that were removed.
+6. Take a snapshot before a large installation and compare it afterwards to see exactly which files and Registry keys changed.
+7. Open the Software Updater to review available updates, exclude anything you do not want touched, and install the rest in one run.
+8. Run Registry Optimizer 2 in Super Safe Mode if the machine is sensitive, and export the logs to HTML, CSV or TXT when you need a record.
 
 ## Requirements
 
 | Component | Supported | Preferred |
 |---|---|---|
-| Operating System | Windows 10 or Windows 11 (32-bit or 64-bit) | Windows 11 x64 with current updates |
-| Processor | x86 or x64 CPU | Any modern x64 CPU |
-| Memory (RAM) | 256 MB minimum | 2 GB or more for archive work and large folders |
-| Disk Space | About 60 MB for the application | SSD with room for the working folders |
-| Display | 1024 x 768 | 1920 x 1080 or higher; High-DPI settings are handled |
-| Network | Optional; needed for FTP and SFTP panel connections | LAN or broadband for remote panels |
+| Operating System | Windows 10 or Windows 11 (64-bit) | Windows 11 64-bit, latest updates |
+| Processor | Intel or AMD x64 processor, 1 GHz | Multi-core x64 processor |
+| Memory (RAM) | 4 GB | 8 GB or more on a machine with many programs |
+| Disk Space | About 120 MB for the program | SSD with free space for snapshots and logs |
+| Display | 1280 x 720 | 1920 x 1080 |
+| Rights | Administrator rights for a full uninstall and Registry work | Administrator account |
 
 ## Compatibility
 
-- Windows 10 and Windows 11, with separate 32-bit and 64-bit installers, MSI packages and portable ZIPs
-- ZIP, 7-Zip, RAR, TAR, gzip, bzip2 and xz archives through packer plugins
-- FTP and SFTP server connections straight from a file panel
-- The same source tree builds for Linux (GTK and Qt) and macOS
-- ANSI and UTF-8 file names, High-DPI displays, dark theme and custom keyboard layouts
+- Windows 10 and Windows 11 on Intel and AMD x64 systems, with administrator rights for full cleanup
+- Removes both classic desktop installers and Windows Store apps, plus browser toolbars and add-ons
+- Handles 32-bit and 64-bit programs, including applications that were installed years before the monitor was enabled
+- Snapshots and logs are stored locally; no cloud account is required for the cleanup work
+- The same vendor ships other system and multimedia tools as separate products and downloads
 
 ## FAQ
 
 <details>
-<summary>Is Double Commander free?</summary>
+<summary>Is Ashampoo UnInstaller free?</summary>
 
-Yes. It is open source under the GNU GPL, with the code on GitHub and Windows packages free to download; there is no paid edition.
-
-</details>
-
-<details>
-<summary>What changed in version 1.2.13?</summary>
-
-It is a bugfix release that addresses known problems in 1.2.12, published on 26 December 2026. The larger feature list came with 1.2.0, including the checksum dialog and the new GIF viewer engine.
+No. It is a commercial product sold on the vendor's shop, which runs promotions from time to time. The installer is not hosted here; the button above points to our download page.
 
 </details>
 
 <details>
-<summary>Do I have to install anything else for archives?</summary>
+<summary>What does version 27 change?</summary>
 
-No. Packer plugins ship with the application and cover ZIP, 7-Zip, RAR, TAR, gzip, bzip2 and xz files without a separate archiver.
-
-</details>
-
-<details>
-<summary>Is there a portable version?</summary>
-
-Yes. The release page carries a ZIP for both x86 and x64 that runs from a folder without writing to Program Files.
+Forensic analysis for existing installations, Registry Optimizer 2 with Super Safe Mode, a new Software Updater, a crash analyzer, up to 50 percent faster cleaning modules, log export to HTML, CSV and TXT, faster program analysis and a new size comparison.
 
 </details>
 
 <details>
-<summary>How is it different from Total Commander?</summary>
+<summary>Does it remove programs that were installed without the monitor?</summary>
 
-It follows the same twin-panel concept and keyboard layout, but is open source, cross-platform and ships 64-bit builds; Total Commander's WCX plugin format is not supported.
+Yes. The forensic analysis builds an uninstall log after the fact for supported programs, then the five-stage procedure removes the program and its traces.
 
 </details>
 
 <details>
-<summary>Where can I download Double Commander 1.2.13 for Windows 11 or 10?</summary>
+<summary>Will it touch my Registry carelessly?</summary>
 
-Use the download button on this page. It opens the Double Commander 2026 1.2.13 guide for Windows 10 and 11 with system requirements, screenshots and FAQ. Keywords: double commander 2026 download, double commander 1.2.13 windows.
+Registry Optimizer 2 removes only entries its scan marks as safe, and Super Safe Mode adds a more conservative pass for machines where a bad cleanup would hurt more than the leftovers.
+
+</details>
+
+<details>
+<summary>Can it update installed applications?</summary>
+
+Yes. The Software Updater lists available updates for installed applications, installs multiple updates in one run, and hides critical components and programs that manage their own updates.
+
+</details>
+
+<details>
+<summary>Does it work alongside Windows' own uninstaller?</summary>
+
+Yes. It reads the same installed program list and adds its own logs, deep cleaning and snapshot history on top, without removing the Windows entry until the cleanup is done.
+
+</details>
+
+<details>
+<summary>Do I need administrator rights?</summary>
+
+For a full uninstall, Registry cleaning and snapshot comparison, yes. The list of installed programs itself is readable without elevation.
 
 </details>
 
@@ -126,13 +126,9 @@ Use the download button on this page. It opens the Double Commander 2026 1.2.13 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cv/download_double-commander-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_ashampoo-uninstaller-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-## Credits
-
-This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
-Released under the MIT License. Copyright (c) 2026 Dmitri Sokolov.
+Released under the GPL-3.0 License. Copyright (c) 2026 Alexey Petrov.

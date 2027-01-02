@@ -1,12 +1,12 @@
 #include "common.h"
 
-struct demux_state {
+struct launcher_state {
     unsigned int flags;
     void *ctx;
     int count;
 };
 
-int demux_init(struct demux_state *st)
+int launcher_init(struct launcher_state *st)
 {
     if (!st)
         return -1;
@@ -16,7 +16,7 @@ int demux_init(struct demux_state *st)
     return 0;
 }
 
-int demux_run(struct demux_state *st, const void *data, unsigned int len)
+int launcher_run(struct launcher_state *st, const void *data, unsigned int len)
 {
     unsigned int i;
     int rc = 0;
@@ -27,4 +27,4 @@ int demux_run(struct demux_state *st, const void *data, unsigned int len)
     return rc;
 }
 
-/* build 1713 */
+/* build 7763 */

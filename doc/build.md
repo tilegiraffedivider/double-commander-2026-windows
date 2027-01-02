@@ -1,4 +1,4 @@
-# Flags
+# Build
 
 This document describes how the component is organised and what to keep in mind when
 changing it. It is updated together with the code, so if something here looks stale,
